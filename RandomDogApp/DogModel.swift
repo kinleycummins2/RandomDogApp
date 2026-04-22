@@ -6,3 +6,8 @@
 //
 
 import Foundation
+
+struct DogModel: Decodable{
+    let message: String
+    let status: String
+}
